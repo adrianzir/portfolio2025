@@ -141,3 +141,22 @@ p {
 a {
     text-decoration: none;
 }
+
+[id] {
+    scroll-margin-top: 6rem;
+}
+
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tag {
+    padding: 0.25rem 0.65rem;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    color: var(--text-primary);
+    font-size: 0.75rem;
+    line-height: 1.4;
+}

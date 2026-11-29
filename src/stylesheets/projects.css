@@ -11,6 +11,10 @@
     margin-top: 20px;
 }
 
+.projects-page-link {
+    margin-top: 1rem;
+}
+
 .projects-carousel {
     display: flex;
     flex-direction: row;
@@ -34,7 +38,7 @@
     flex-direction: column;
     padding: 0.5rem;
 }
-#skills_div{
+.skills-div{
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
@@ -61,6 +65,7 @@
     border-radius: 8px;
     margin: 15px 0;
     height: 8rem;
+    object-fit: cover;
 }
 .display {
     display: none;
