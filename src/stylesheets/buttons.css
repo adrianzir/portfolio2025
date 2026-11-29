@@ -44,6 +44,17 @@
     color: var(--text-primary);
 }
 
+.btn-outline {
+    background-color: transparent;
+    color: var(--accent);
+    border: 2px solid var(--accent);
+}
+
+.btn-outline:hover {
+    background-color: var(--accent);
+    color: var(--black);
+}
+
 .rectangle_btn_expand_p {
     background-color: transparent;
     border: none;

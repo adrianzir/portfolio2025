@@ -60,4 +60,30 @@
 
 #theme_btn {
     margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 14px;
+    font-size: 1.25rem;
+}
+
+@media (max-width: 640px) {
+    .navbar {
+        gap: 0.5rem;
+        padding: 12px 14px;
+    }
+
+    .navbar ul {
+        gap: 0.5rem;
+    }
+
+    .navbar ul li a {
+        padding: 6px;
+        font-size: 0.85rem;
+    }
+
+    #theme_btn {
+        padding: 8px 10px;
+        font-size: 1.1rem;
+    }
 }

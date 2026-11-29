@@ -1,0 +1,102 @@
+.experience-section {
+    align-items: stretch;
+    padding-top: 7rem;
+}
+
+.experience-section > h1,
+.experience-section > p {
+    text-align: center;
+}
+
+.timeline {
+    position: relative;
+    width: min(900px, 100%);
+    margin: 2.5rem auto 0;
+    padding-left: 2rem;
+    border-left: 2px solid var(--accent);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.timeline-item {
+    position: relative;
+}
+
+.timeline-dot {
+    position: absolute;
+    top: 0.5rem;
+    left: -2.62rem;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--bg-primary);
+}
+
+.timeline-content {
+    padding: 1.25rem 1.5rem;
+    background: var(--card-bg);
+    border-radius: 14px;
+    box-shadow: 0 4px 10px var(--shadow);
+    text-align: left;
+}
+
+.timeline-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+}
+
+.timeline-header h2 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.timeline-period {
+    color: var(--accent);
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.timeline-content h3 {
+    margin: 0.25rem 0 0.75rem;
+    color: var(--text-primary);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.timeline-summary {
+    opacity: 0.85;
+    font-style: italic;
+}
+
+.timeline-bullets {
+    margin: 0.75rem 0 1rem;
+    padding-left: 1.2rem;
+    line-height: 1.6;
+}
+
+.timeline-bullets li {
+    margin-bottom: 0.4rem;
+}
+
+@media (max-width: 640px) {
+    .experience-section {
+        padding-top: 6rem;
+    }
+
+    .timeline {
+        padding-left: 1.25rem;
+    }
+
+    .timeline-dot {
+        left: -1.87rem;
+    }
+
+    .timeline-content {
+        padding: 1rem;
+    }
+}
